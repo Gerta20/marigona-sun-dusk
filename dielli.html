@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="sq" data-pending-lang data-title="24 orë|24 hours|24 Stunden">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Marigona Sun · 24 orë</title>
+<meta name="description" content="Shihni si e ndriçon dielli lagjen Marigona Sun gjatë gjithë ditës, me kohët e sakta të lindjes dhe perëndimit.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B1D1A">
+<meta property="og:title" content="Marigona Sun · 24 orë">
+<meta property="og:image" content="assets/img/mp-day-1024.webp">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="preload" href="assets/fonts/alvarosa.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(){try{var l=localStorage.getItem('ms-lang');if(!l||l==='sq'){document.documentElement.removeAttribute('data-pending-lang')}}catch(e){document.documentElement.removeAttribute('data-pending-lang')}setTimeout(function(){document.documentElement.removeAttribute('data-pending-lang')},1500)})()</script>
+<link rel="stylesheet" href="night.css">
+</head>
+<body class="pg-sun">
+<a class="skip" href="#main" data-t="skip">Kalo te përmbajtja</a>
+
+<header class="hd solid-always" id="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="index.html" aria-label="Marigona Sun"><img src="assets/img/logo-white.webp" width="240" height="151" alt="Marigona Sun"></a>
+    <nav class="nav" aria-label="Kryesore" data-ta="aria-label:navl">
+      <a href="shtepite.html" data-t="n1">Shtëpitë</a>
+      <a href="jeta.html" data-t="n2">Jeta</a>
+      <a href="lokacioni.html" data-t="n3">Lokacioni</a>
+      <a href="koncepti.html" data-t="n4">Koncepti</a>
+      <a href="dielli.html" data-t="n5" aria-current="page">24 orë</a>
+    </nav>
+    <div class="langs top" role="group" aria-label="Gjuha" data-ta="aria-label:lang">
+      <button type="button" data-lang="0" aria-pressed="true">SQ</button><button type="button" data-lang="1" aria-pressed="false">EN</button><button type="button" data-lang="2" aria-pressed="false">DE</button>
+    </div>
+    <a class="btn hb" href="#vizita" data-open data-t="cta_s">Rezervo vizitë</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menyja" data-ta="aria-label:menu"><span></span><span></span></button>
+  </div>
+</header>
+<div class="menu" id="menu">
+  <a class="m" href="shtepite.html" data-t="n1">Shtëpitë</a>
+  <a class="m" href="jeta.html" data-t="n2">Jeta</a>
+  <a class="m" href="lokacioni.html" data-t="n3">Lokacioni</a>
+  <a class="m" href="koncepti.html" data-t="n4">Koncepti</a>
+  <a class="m" href="dielli.html" data-t="n5" aria-current="page">24 orë</a>
+  <a class="btn" href="#vizita" data-open data-t="cta">Rezervo një vizitë</a>
+  <div class="langs" role="group" aria-label="Gjuha" data-ta="aria-label:lang">
+    <button type="button" data-lang="0" aria-pressed="true">SQ</button><button type="button" data-lang="1" aria-pressed="false">EN</button><button type="button" data-lang="2" aria-pressed="false">DE</button>
+  </div>
+</div>
+
+<main id="main" class="sun-pg">
+  <div class="wrap sun-head">
+    <div>
+      <p class="eb" data-t="sp_eb">24 orë në Marigona Sun</p>
+      <h1 class="h2" lang="en">The neighbourhood, <em>hour by hour.</em></h1>
+    </div>
+    <p class="lead" data-t="sp_p">Zgjidhni një orë dhe shihni si e ndriçon dielli lagjen, nga agimi deri në natë. Lindja dhe perëndimi janë llogaritur për vendndodhjen e saktë të Marigona Sun.</p>
+  </div>
+
+  <div class="wrap">
+    <div class="stage" id="stage">
+      <img class="s-day" id="sday" src="assets/img/mp-day-1024.webp" srcset="assets/img/mp-day-800.webp 800w, assets/img/mp-day-1024.webp 1024w" sizes="(max-width:1300px) 100vw, 1240px" width="1024" height="576" alt="Lagjja Marigona Sun nga ajri" data-ta="alt:sp_alt">
+      <span class="s-tint s-warm" id="swarm"></span>
+      <span class="s-tint s-blush" id="sblush"></span>
+      <span class="s-tint s-blue" id="sblue"></span>
+      <img class="s-night" id="snight" src="assets/img/mp-night-1024.webp" srcset="assets/img/mp-night-800.webp 800w, assets/img/mp-night-1024.webp 1024w" sizes="(max-width:1300px) 100vw, 1240px" width="1024" height="576" alt="">
+      <div class="s-read" aria-live="polite"><b id="stime">--:--</b><span id="sphase">&nbsp;</span></div>
+    </div>
+
+    <div class="dial" id="dial">
+      <svg viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true">
+        <defs><clipPath id="above"><rect x="0" y="0" width="1000" height="100"/></clipPath></defs>
+        <line class="hz" x1="0" y1="100" x2="1000" y2="100"/>
+        <path class="curve-dim" id="cdim" d=""/>
+        <path class="curve" id="cup" d="" clip-path="url(#above)"/>
+        <line class="mk" id="mrise" x1="0" y1="92" x2="0" y2="108"/>
+        <line class="mk" id="mset" x1="0" y1="92" x2="0" y2="108"/>
+        <line class="now" id="nowl" x1="0" y1="0" x2="0" y2="150"/>
+        <circle class="halo" id="sh" cx="0" cy="100" r="16"/>
+        <circle class="dot" id="sd" cx="0" cy="100" r="6"/>
+      </svg>
+      <div class="ticks" aria-hidden="true"><span>00</span><span>03</span><span>06</span><span>09</span><span>12</span><span>15</span><span>18</span><span>21</span><span>24</span></div>
+      <input type="range" id="srange" min="0" max="1439" step="1" value="720" aria-label="Ora e ditës" data-ta="aria-label:sp_range">
+    </div>
+
+    <div class="s-ctrl">
+      <div class="chips" role="group" aria-label="Data" data-ta="aria-label:sp_date">
+        <button type="button" data-day="today" aria-pressed="true" data-t="sp_today">Sot</button>
+        <button type="button" data-day="06-21" aria-pressed="false" data-t="sp_summer">21 qershor</button>
+        <button type="button" data-day="12-21" aria-pressed="false" data-t="sp_winter">21 dhjetor</button>
+      </div>
+      <div class="chips">
+        <button type="button" id="splay" aria-pressed="false"><span data-t="sp_play">Luaj ditën</span></button>
+        <button type="button" id="snow" data-t="sp_now">Tani</button>
+      </div>
+    </div>
+
+    <dl class="s-facts">
+      <div><dt data-t="sp_rise">Lindja</dt><dd id="frise">--:--</dd></div>
+      <div><dt data-t="sp_set">Perëndimi</dt><dd id="fset">--:--</dd></div>
+      <div><dt data-t="sp_len">Gjatësia e ditës</dt><dd id="flen">--</dd></div>
+      <div><dt data-t="sp_alt2">Lartësia e diellit</dt><dd id="falt">--</dd></div>
+    </dl>
+  </div>
+
+  <section class="wrap s-end" id="vizita">
+    <p class="lead" data-t="sp_end">Lagjja shikon nga perëndimi, mbi Prishtinë. Mbrëmjet këtu marrin dritën e fundit të ditës.</p>
+    <div class="fin-a">
+      <a class="btn" href="#vizita" data-open><span data-t="cta">Rezervo një vizitë</span></a>
+      <a class="tl" href="index.html" data-t="sp_back">Kthehu në faqen kryesore</a>
+    </div>
+  </section>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft-g">
+    <a href="index.html" aria-label="Marigona Sun"><img src="assets/img/logo-white.webp" width="240" height="151" alt="Marigona Sun" loading="lazy"></a>
+    <nav aria-label="Fundi" data-ta="aria-label:foot"><a href="shtepite.html" data-t="n1">Shtëpitë</a><a href="jeta.html" data-t="n2">Jeta</a><a href="lokacioni.html" data-t="n3">Lokacioni</a><a href="koncepti.html" data-t="n4">Koncepti</a><a href="dielli.html" data-t="n5">24 orë</a></nav>
+    <small>© 2026 Marigona Sun · <span data-t="viz_note">Të gjitha pamjet janë vizualizime.</span></small>
+  </div>
+</footer>
+
+<dialog class="vz" id="vz" aria-labelledby="vz-t">
+  <form method="dialog" id="vzf" novalidate>
+    <button class="x" type="button" value="close" aria-label="Mbyll" data-ta="aria-label:close">&times;</button>
+    <h2 id="vz-t" data-t="vz_h">Rezervo një vizitë</h2>
+    <label><span data-t="fn">Emri</span><input name="n" autocomplete="name" required></label>
+    <label><span data-t="fp">Telefoni</span><input name="p" type="tel" autocomplete="tel"></label>
+    <label><span data-t="fe">Email</span><input name="e" type="email" autocomplete="email"></label>
+    <label><span data-t="fx">Shënime</span><textarea name="x"></textarea></label>
+    <p class="err" id="vze" role="alert"></p>
+    <div class="acts"><button class="btn" type="submit" value="wa" data-t="send_wa">Dërgo në WhatsApp</button><button class="btn ghost" type="submit" value="mail" data-t="send_mail">Dërgo me email</button></div>
+  </form>
+</dialog>
+
+<div class="ck" id="ck" hidden role="region" aria-label="Cookies">
+  <p data-t="ck">Përdorim vetëm cookies të nevojshme, për gjuhën dhe zgjedhjet tuaja.</p>
+  <button type="button" data-ck="0" data-t="ck_no">Refuzo</button><button type="button" class="ok" data-ck="1" data-t="ck_ok">Prano</button>
+</div>
+<div class="cur" id="cur" aria-hidden="true"></div>
+<script src="sun.js" defer></script>
+<script src="night.js" defer></script>
+</body>
+</html>
